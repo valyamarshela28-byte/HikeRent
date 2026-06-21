@@ -88,7 +88,7 @@ export const knowledgeBase: KnowledgeBase[] = [
   {
     id: 'lokasi',
     keywords: ['lokasi', 'alamat', 'dimana', 'tempat', 'store', 'toko'],
-    response: 'Lokasi store kami:\n\n📍 HikeRent Store\n Kemadu Lor, Kec. Kutoarjo\nPurworejo, Jawa Tengah 54212\n\n🗺️ Google Maps: search "HikeRent Malang"\n🅿️ Area parkir tersedia untuk mobil & motor\n\nBuka dari Senin-Sabtu 08:00-20:00!',
+    response: 'Lokasi store kami:\n\n📍 HikeRent Store\n Kemadu Lor, Kec. Kutoarjo\nPurworejo, Jawa Tengah 54212\n\n🗺️ Google Maps: search "HikeRent Kutoarjo"\n\nBuka dari Senin-Sabtu 08:00-20:00!',
     category: 'lokasi',
   },
 
@@ -243,9 +243,9 @@ export function findResponse(input: string): string {
 
   // Fallback
   const fallbacks = [
-    'Hmm, saya belum paham pertanyaannya nih 😅\n\nBisa coba tanya dengan kata kunci seperti: harga, booking, lokasi, paket, atau jam operasional?\n\nAtau hubungi kami via WhatsApp 0812-3456-7890 untuk bantuan langsung! 📱',
+    'Hmm, saya belum paham pertanyaannya nih 😅\n\nBisa coba tanya dengan kata kunci seperti: harga, booking, lokasi, paket, atau jam operasional?\n\nAtau hubungi kami via WhatsApp 0812-2863-8440 untuk bantuan langsung! 📱',
     'Maaf, saya belum bisa menjawab pertanyaan itu 😔\n\nCoba tanya tentang:\n📋 Harga & promo\n📦 Produk yang tersedia\n📍 Lokasi & pengiriman\n📝 Cara booking\n\nAtau chat langsung ke WhatsApp kami ya!',
-    'Oke, pertanyaan yang menarik! Tapi saya belum punya jawabannya 🤔\n\nSilakan hubungi tim HikeRent di WhatsApp 0812-3456-7890 untuk jawaban yang lebih detail. Terima kasih! 🏔️',
+    'Oke, pertanyaan yang menarik! Tapi saya belum punya jawabannya 🤔\n\nSilakan hubungi tim HikeRent di WhatsApp 0812-2863-8440 untuk jawaban yang lebih detail. Terima kasih! 🏔️',
   ]
 
   return fallbacks[Math.floor(Math.random() * fallbacks.length)]

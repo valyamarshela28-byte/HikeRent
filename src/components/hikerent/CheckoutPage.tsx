@@ -409,11 +409,11 @@ export default function CheckoutPage() {
                         </div>
                       </div>
                       <div className="mt-4">
-                        <label className="block text-sm font-medium text-forest mb-1.5">Alamat Pengambilan</label>
+                        <label className="block text-sm font-medium text-forest mb-1.5">Alamat Anda </label>
                         <textarea
                           value={formData.address}
                           onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                          placeholder="Masukkan alamat lengkap untuk pengambilan/pengantaran gear"
+                          placeholder="Masukkan alamat lengkap"
                           className="w-full rounded-xl border border-forest-50 focus:border-forest-300 px-4 py-3 text-sm min-h-[80px] resize-none outline-none transition-colors"
                         />
                       </div>

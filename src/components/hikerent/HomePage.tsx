@@ -92,8 +92,8 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { number: '200+', label: 'Gear Tersedia' },
-              { number: '300+', label: 'Pelanggan Puas' },
+              { number: '100+', label: 'Gear Tersedia' },
+              { number: '100+', label: 'Pelanggan Puas' },
               { number: '50+', label: 'Destinasi' },
               { number: '4.8', label: 'Rating', icon: Star },
             ].map((stat, i) => (
@@ -238,7 +238,7 @@ export default function HomePage() {
               <span className="text-earth">Berikutnya?</span>
             </h2>
             <p className="text-white/70 text-lg max-w-xl mx-auto mb-8">
-              Bergabung dengan 300+ pendaki yang telah mempercayakan kebutuhan gear outdoor mereka kepada HikeRent.
+              Bergabung dengan 100+ pendaki yang telah mempercayakan kebutuhan gear outdoor mereka kepada HikeRent.
             </p>
             <button
               onClick={() => navigateTo('catalog')}
