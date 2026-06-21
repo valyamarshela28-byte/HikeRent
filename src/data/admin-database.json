@@ -1,0 +1,234 @@
+{
+  "admins": [
+    {
+      "id": "admin-001",
+      "username": "admin",
+      "email": "admin@hikerent.id",
+      "password_hash": "hashed_password_here",
+      "role": "super_admin",
+      "name": "Valya",
+      "phone": "081228638440",
+      "avatar": "/avatars/admin-001.jpg",
+      "face_recognition": {
+        "enabled": true,
+        "face_id": "face_admin_001",
+        "face_descriptor": [
+          0.12, -0.34, 0.56, -0.78, 0.91,
+          -0.23, 0.45, -0.67, 0.89, -0.11,
+          0.33, -0.55, 0.77, -0.99, 0.21,
+          -0.43, 0.65, -0.87, 0.09, -0.31,
+          0.53, -0.75, 0.97, -0.19, 0.41,
+          -0.63, 0.85, -0.07, 0.29, -0.51,
+          0.73, -0.95, 0.17, -0.39, 0.61,
+          -0.83, 0.05, 0.27, -0.49, 0.71,
+          -0.93, 0.15, 0.37, -0.59, 0.81,
+          -0.03, 0.25, -0.47, 0.69, -0.91,
+          0.13, -0.35, 0.57, -0.79, 0.01,
+          -0.23, 0.45, -0.67, 0.89, -0.11,
+          0.33, -0.55, 0.77, 0.99, -0.21,
+          0.43, 0.65, -0.87, 0.09, -0.31,
+          0.53, -0.75, 0.97, -0.19, 0.41
+        ],
+        "reference_photos": [
+          "/face-data/admin-001/front.jpg",
+          "/face-data/admin-001/left.jpg",
+          "/face-data/admin-001/right.jpg",
+          "/face-data/admin-001/smile.jpg"
+        ],
+        "registered_at": "2024-01-15T08:00:00Z",
+        "last_verified": "2026-06-26T13:30:00Z",
+        "confidence_threshold": 0.85,
+        "liveness_check": true,
+        "anti_spoofing": true
+      },
+      "created_at": "2024-01-01T00:00:00Z",
+      "last_login": "2026-06-20T08:15:00Z",
+      "is_active": true,
+      "two_factor_enabled": true
+    },
+    {
+      "id": "admin-002",
+      "username": "operator_malang",
+      "email": "operator@hikerent.id",
+      "password_hash": "hashed_password_here",
+      "role": "operator",
+      "name": "Marshel",
+      "phone": "081298765432",
+      "avatar": "/avatars/admin-002.jpg",
+      "face_recognition": {
+        "enabled": true,
+        "face_id": "face_admin_002",
+        "face_descriptor": [
+          -0.15, 0.42, -0.68, 0.31, -0.57,
+          0.83, -0.12, 0.49, -0.76, 0.94,
+          -0.28, 0.61, -0.83, 0.15, -0.47,
+          0.79, -0.06, 0.38, -0.65, 0.92,
+          -0.24, 0.56, -0.78, 0.11, -0.43,
+          0.75, -0.02, 0.34, -0.61, 0.88,
+          -0.2, 0.52, -0.74, 0.07, -0.39,
+          0.71, -0.98, 0.3, -0.57, 0.84,
+          -0.16, 0.48, -0.7, 0.13, -0.45,
+          0.77, -0.04, 0.36, -0.63, 0.9,
+          -0.22, 0.54, -0.76, 0.09, -0.41,
+          0.73, -0.0, 0.32, -0.59, 0.86,
+          -0.18, 0.5, -0.72, 0.05, -0.37,
+          0.69, -0.96, 0.28, -0.55, 0.82,
+          -0.14, 0.46, -0.68, 0.11, -0.33
+        ],
+        "reference_photos": [
+          "/face-data/admin-002/front.jpg",
+          "/face-data/admin-002/left.jpg",
+          "/face-data/admin-002/right.jpg",
+          "/face-data/admin-002/smile.jpg"
+        ],
+        "registered_at": "2024-03-10T09:00:00Z",
+        "last_verified": "2026-05-28T14:20:00Z",
+        "confidence_threshold": 0.85,
+        "liveness_check": true,
+        "anti_spoofing": true
+      },
+      "created_at": "2024-03-01T00:00:00Z",
+      "last_login": "2026-06-19T17:45:00Z",
+      "is_active": true,
+      "two_factor_enabled": false
+    },
+    {
+      "id": "admin-003",
+      "username": "warehouse_staff",
+      "email": "warehouse@hikerent.id",
+      "password_hash": "hashed_password_here",
+      "role": "warehouse",
+      "name": "Shela",
+      "phone": "081355566677",
+      "avatar": "/avatars/admin-003.jpg",
+      "face_recognition": {
+        "enabled": false,
+        "face_id": null,
+        "face_descriptor": [],
+        "reference_photos": [],
+        "registered_at": null,
+        "last_verified": null,
+        "confidence_threshold": 0.85,
+        "liveness_check": false,
+        "anti_spoofing": false
+      },
+      "created_at": "2025-06-15T00:00:00Z",
+      "last_login": "2026-06-20T06:00:00Z",
+      "is_active": true,
+      "two_factor_enabled": false
+    }
+  ],
+  "face_recognition_config": {
+    "model_version": "1.2.0",
+    "embedding_dimension": 75,
+    "supported_orientations": ["front", "left_profile", "right_profile", "up_angle"],
+    "max_distance_threshold": 0.6,
+    "min_confidence": 0.85,
+    "liveness_detection": {
+      "enabled": true,
+      "challenges": ["blink", "turn_left", "turn_right", "smile", "nod"],
+      "timeout_seconds": 30,
+      "max_attempts": 3
+    },
+    "anti_spoofing": {
+      "enabled": true,
+      "detect_screens": true,
+      "detect_prints": true,
+      "detect_masks": true,
+      "detect_3d_masks": true
+    },
+    "storage": {
+      "type": "vector_database",
+      "collection": "face_descriptors",
+      "index": "hnsw",
+      "backup_enabled": true,
+      "backup_frequency": "daily"
+    },
+    "logging": {
+      "access_logs": true,
+      "failed_attempts_log": true,
+      "retention_days": 90
+    }
+  },
+  "login_config": {
+    "max_login_attempts": 5,
+    "lockout_duration_minutes": 30,
+    "password_requirements": {
+      "min_length": 8,
+      "require_uppercase": true,
+      "require_lowercase": true,
+      "require_numbers": true,
+      "require_special_chars": true
+    },
+    "session_config": {
+      "token_expiry_hours": 24,
+      "refresh_token_expiry_days": 7,
+      "max_concurrent_sessions": 3
+    },
+    "allowed_ips": [
+      "192.168.1.0/24",
+      "10.0.0.0/8",
+      "127.0.0.1"
+    ],
+    "maintenance_mode": false
+  },
+  "roles": {
+    "super_admin": {
+      "description": "Akses penuh ke semua fitur",
+      "permissions": [
+        "manage_admins",
+        "manage_products",
+        "manage_orders",
+        "manage_customers",
+        "view_analytics",
+        "manage_settings",
+        "manage_face_recognition",
+        "export_data",
+        "view_logs"
+      ]
+    },
+    "operator": {
+      "description": "Mengelola operasional harian",
+      "permissions": [
+        "manage_products",
+        "manage_orders",
+        "manage_customers",
+        "view_analytics"
+      ]
+    },
+    "warehouse": {
+      "description": "Mengelola stok gudang",
+      "permissions": [
+        "manage_products",
+        "view_orders"
+      ]
+    }
+  },
+  "audit_log": [
+    {
+      "timestamp": "2026-06-20T08:15:00Z",
+      "admin_id": "admin-001",
+      "action": "login",
+      "method": "face_recognition",
+      "ip": "192.168.1.100",
+      "confidence": 0.96,
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-06-19T17:45:00Z",
+      "admin_id": "admin-002",
+      "action": "login",
+      "method": "password",
+      "ip": "10.0.0.55",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-06-20T06:00:00Z",
+      "admin_id": "admin-003",
+      "action": "login",
+      "method": "password",
+      "ip": "192.168.1.102",
+      "status": "success"
+    }
+  ]
+}
